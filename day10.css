@@ -1,0 +1,402 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+body{
+    width: 100%;
+    height: 10000px;
+    background-image: linear-gradient( to top right,  rgba(9, 168, 147, 0.884) 80%, rgb(184, 16, 108));
+    background-repeat: no-repeat;
+
+}
+li{
+    list-style: none ;
+}
+a{
+    text-decoration: none;
+    color: white ;
+}
+.con{
+    position: relative;
+    top: -50px;
+    font-size: 65px;
+    color: rgba(0, 0, 0, 0.151);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+
+.h2{
+    position: relative;
+    top: 20px;
+    color: white;
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.h5{
+       color: white;
+    font-size: 20px;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.h6{
+    font-size: 18px;
+    color: white;
+}
+
+  
+
+
+/* ?               silde 2 */
+
+.h3{
+    color: white;
+    font-size: 40px;
+   font-weight: bold;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
+
+}
+
+.content {
+    color: white;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.img-6 :hover{
+     transform: scale(1.08) translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+     z-index: 10;
+}
+.price :hover{
+     transform: scale(1.08) translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+     z-index: 10;
+}
+
+
+
+/* ?                      silde 4 */
+
+.p{
+    position: relative;
+    top: 40px;
+    color: white;
+    font-size: 25px;
+    font-family: cursive;
+}
+
+.p2{
+     position: relative;
+    top: 60px;
+    color: rgba(255, 255, 255, 0.527);
+    font-size: 18px;
+    font-family: cursive;
+}
+.map{
+    position: relative;
+    top: 130px;
+    height: 300px;
+}
+.insurance-list{
+    color: rgba(0, 0, 0, 0.432);
+}
+
+
+
+
+
+/* ?                    silde 4 */
+.image-4  {
+  position: relative;
+  left: -20px;
+}
+.logo-2{
+    position: relative;
+    top: -50px;
+    left: 260px;
+}
+
+
+
+.about{
+    color: rgba(255, 255, 255, 0.747);
+    font-size: 50px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+.pre{
+    color: rgba(255, 255, 255, 0.603);
+}
+
+
+.pre-2{
+    color: white;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* !    silde 5 */
+.back{
+    background-color: rgb(168, 24, 84);
+    width: 100%;
+    height: 600px;
+    position: relative;
+    top: 500px;
+    margin: 0;
+    padding: 0;
+
+}
+.h4{
+    color: white;
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.pre-3{
+    color: rgba(255, 255, 255, 0.664);
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: relative;
+    top: 50px;
+}
+
+.list{
+    position: relative;
+    top: 200px;
+  gap: 10px;
+  border-radius: 50%;
+}
+
+
+
+
+@media  (min-width : 700px ){
+    
+
+body{
+    width: 100%;
+    height: 6800px;
+    background-image: linear-gradient( to top right,  rgba(9, 168, 147, 0.884) 80%, rgb(184, 16, 108));
+    background-repeat: no-repeat;
+
+}
+
+    .con{
+    position: relative;
+    top: 30px;
+    font-size: 150px;
+    color: rgba(0, 0, 0, 0.11);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+    li{
+    list-style: none ;
+    position: relative;
+    top: -200px;
+}
+.h2{
+    color: white;
+    font-size: 75px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+}
+.h5{
+       color: white;
+    font-size: 25px;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+  
+}
+.h6{
+    font-size: 20px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   position: relative;
+ left: -40px;
+}
+
+
+/* ?          silde 2 */
+
+.h3{
+    color: white;
+    font-size: 70px;
+   font-weight: bold;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.h2{
+    color: white;
+    font-size: 70px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: relative;
+    top: 30px;
+   
+}
+.map{
+    position: relative;
+    top: 130px;
+    height: 450px;
+}
+
+.insurance-list{
+    color: rgba(0, 0, 0, 0.432);
+    position: relative;
+    top: 250px;
+}
+
+
+/* !            silde 4 */
+
+.about{
+    color: rgba(255, 255, 255, 0.747);
+    font-size: 75px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    position: relative;
+    top: 150px;
+}
+
+.pre{
+    color: rgba(255, 255, 255, 0.603);
+}
+
+
+.pre-2{
+    color: white;
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+position: relative;
+top: 60px;
+
+
+}
+
+.list{
+    position: relative;
+    top: 500px;
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media  ( min-width : 900px ) {
+ .con{
+    position: relative;
+    top: 30px;
+    font-size: 200px;
+    color: rgba(0, 0, 0, 0.11);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+   li{
+    list-style: none ;
+    position: relative;
+    top: -250px;
+}
+
+
+
+
+/* ?               silde 2 */
+
+.h3{
+    color: white;
+    font-size: 65px;
+   font-weight: bold;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   position: relative;
+   top: -20px;
+  
+
+}
+
+.content {
+    color: white;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: relative;
+    top: -50px;
+}
+
+
+
+
+
+
+/* ?                         slide 3 */
+
+
+.menu-2{
+   position: relative;
+   top: 80px;
+   left: -150px;
+}
+
+
+.content-4{
+    position: relative;
+    left: 20px;
+    font-size: 26px;
+}
+
+
+
+
+
+
+
+
+
+
+/*  !            silde 4  */
+
+.about{
+    color: rgba(255, 255, 255, 0.747);
+    font-size: 80px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    position: relative;
+    top: 200px;
+}
+
+.pre{
+    color: rgba(255, 255, 255, 0.603);
+    position: relative;
+    top: -50px;
+    font-size: 18px;
+}
+
+
+.pre-2{
+    color: white;
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+position: relative;
+top: 60px;
+
+
+}
+
+
+
+
+}
